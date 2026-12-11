@@ -85,7 +85,7 @@ input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid 
 .post.sq{width:1080px;height:1080px;flex-direction:row}
 .post.st{width:1080px;height:1920px;flex-direction:column-reverse}
 .pn{position:relative;box-sizing:border-box;display:flex;flex-direction:column;background-repeat:repeat}
-.sq .pn{width:560px;height:1080px;padding:48px 56px 48px 60px;justify-content:space-between;gap:32px}
+.sq .pn{width:680px;height:1080px;padding:48px 56px 48px 60px;justify-content:space-between;gap:32px}
 .sq .mid,.sq .dt{margin-top:0}
 .st .pn{width:1080px;flex:1;min-height:0;padding:64px 72px 72px}
 .pn p{margin:0}
@@ -96,15 +96,17 @@ input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid 
 .pill{font-weight:700;line-height:1.3;color:var(--pbg);background:var(--pacc);padding:6px 18px;font-size:34px}
 .chip{font-weight:600;line-height:1.3;color:var(--pacc);border:2px solid var(--pacc);padding:4px 16px;font-size:34px}
 .hj{font-family:'Naskh',serif;font-weight:600;color:var(--pmut);font-size:30px;line-height:1.5;margin-top:10px!important;direction:rtl;unicode-bidi:isolate}
-.tt{margin-top:14px;width:100%}
+.tt{margin-top:12px;width:100%;display:flex;flex-wrap:wrap;column-gap:16px}
 .tt p{white-space:nowrap}
 .t1{line-height:1.05}.t2{line-height:1.02}
 .dt{margin-top:36px;padding-top:26px;border-top:1.5px solid var(--pline2);display:flex;flex-direction:column;gap:18px;width:100%}
 .lb{font-size:26px;color:var(--pmut);line-height:1.3}
 .tm{font-weight:800;color:var(--pacc);line-height:1.2;white-space:nowrap}
-.ps{font-weight:700;font-size:36px;line-height:1.3}
+.pb{margin-top:22px;width:100%;box-sizing:border-box;background:var(--pacc);padding:20px 26px 24px}
+.pb .lb{color:var(--pbg);opacity:.8;font-size:26px;font-weight:600}
+.ps{font-weight:800;font-size:50px;line-height:1.14;color:var(--pbg);text-wrap:balance}
 .tp{font-weight:600;font-size:32px;line-height:1.3}
-.st .pill,.st .chip{font-size:42px}.st .hj{font-size:36px}.st .lb{font-size:30px}.st .ps{font-size:44px}.st .tp{font-size:38px}
+.st .pill,.st .chip{font-size:42px}.st .hj{font-size:36px}.st .lb{font-size:30px}.st .pb .lb{font-size:32px}.st .ps{font-size:80px}.st .pb{padding:26px 32px 30px;margin-top:28px}.st .tp{font-size:38px}
 .ph{position:relative;overflow:hidden;flex:1}
 .st .ph{flex:none;height:800px}
 .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -113,13 +115,14 @@ input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid 
 .fr{position:absolute;border:1.5px solid var(--pline);box-sizing:border-box}
 .sq .fr{top:28px;right:28px;bottom:28px;left:34px}.st .fr{top:28px;right:28px;bottom:34px;left:28px}
 .bn{position:absolute;display:flex;align-items:center;gap:16px;background:var(--pbg);border:1.5px solid var(--pacc);padding:18px 24px;color:var(--pacc);font-weight:700;font-size:28px;line-height:1.3;text-wrap:balance}
-.sq .bn{left:54px;right:48px;bottom:48px}.st .bn{left:48px;right:48px;bottom:54px;font-size:34px}
+.sq .bn{left:54px;right:48px;bottom:48px;font-size:24px;padding:14px 18px;gap:12px}
+.sq .bn svg{width:28px;height:28px}.st .bn{left:48px;right:48px;bottom:54px;font-size:34px}
 .bn svg{flex:none}
 .bn2,.mp{display:none}
 .st .mn,.st .bn{display:none}
 .st .mid{margin-top:0}
-.st .dt{margin-bottom:40px}
-.st .bn2{display:flex;margin-top:auto;align-items:center;gap:16px;border:1.5px solid var(--pacc);padding:20px 26px;color:var(--pacc);font-weight:700;font-size:34px;line-height:1.3;text-wrap:balance}
+.st .pn{justify-content:space-between}
+.st .bn2{display:flex;margin-top:0;align-items:center;gap:16px;border:1.5px solid var(--pacc);padding:20px 26px;color:var(--pacc);font-weight:700;font-size:34px;line-height:1.3;text-wrap:balance}
 .st .bn2 svg{flex:none}
 .st .mp{display:block;position:absolute;left:48px;right:48px;bottom:54px;background:var(--pbg);border:1.5px solid var(--pacc);padding:18px 26px;color:var(--pacc);font-weight:700;font-size:46px;line-height:1.25}
 </style>
@@ -130,10 +133,10 @@ input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid 
             <div class="dr"><p class="pill" id="pill"></p><p class="chip" id="chip"></p></div>
             <p class="hj" id="hj"></p>
             <div class="tt"><p class="t1" id="t1"></p><p class="t2" id="t2"></p></div>
+            <div class="pb"><p class="lb" id="pl"></p><p class="ps" id="ps"></p></div>
           </div>
           <div class="dt">
             <div><p class="lb" id="tl"></p><p class="tm" id="tm"></p></div>
-            <div><p class="lb" id="pl"></p><p class="ps" id="ps"></p></div>
             <div id="tpb"><p class="lb">বিষয়</p><p class="tp" id="tp"></p></div>
           </div>
           <div class="bn2" id="bn2"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V11a7 7 0 0 1 14 0v10"/><path d="M3 21h18"/><path d="M12 4V2"/></svg><span>বোনদের জন্য পৃথক নামাজের ব্যবস্থা রয়েছে</span></div>
@@ -220,10 +223,11 @@ function render(){const m=M[S.m],pr=m.pr[S.p],pp=P[S.p],post=$('post'),d=S.date?
   const bad=d&&!okFor(pr.rule,d);$('dateWarn').hidden=!bad;if(bad)$('dateWarn').textContent='এই তারিখটি '+pr.pill.replace('প্রতি ','')+' নয়।';
   fit();scale()}
 function fit(){const st=S.size==='st',kh=S.p==='khutbah';
-  const base=kh?{t1:st?184:168,t2:st?184:168,c1:'--pink',w1:800}:{t1:st?118:100,t2:st?236:200,c1:'--pacc',w1:700};
+  const base=kh?{t1:st?76:58,t2:st?76:58,c1:'--pink',w1:800}:{t1:st?76:58,t2:st?76:58,c1:'--pacc',w1:800};
   const tm=st?84:78;let k=1;const pn=$('pn');
   const apply=()=>{const a=$('t1'),b=$('t2'),c=$('tm');a.style.fontSize=base.t1*k+'px';a.style.fontWeight=base.w1;a.style.color=`var(${base.c1})`;b.style.fontSize=base.t2*k+'px';b.style.fontWeight=800;b.style.color='var(--pink)';c.style.fontSize=tm+'px';
     for(const e of [a,b,c]){let s=parseFloat(e.style.fontSize);while(e.scrollWidth>e.clientWidth+1&&s>20){s*=.96;e.style.fontSize=s+'px'}}};
+  const ps=$('ps');ps.style.fontSize='';let fs=parseFloat(getComputedStyle(ps).fontSize);const lh=()=>parseFloat(getComputedStyle(ps).lineHeight)||fs*1.14;while(ps.offsetHeight>lh()*2+4&&fs>24){fs*=.95;ps.style.fontSize=fs+'px'}
   apply();while(pn.scrollHeight>pn.clientHeight+1&&k>.6){k-=.04;apply()}
   for(const e of [$('t1'),$('t2'),$('tm')]){const cs=getComputedStyle(e);ctx.font=cs.fontWeight+' '+cs.fontSize+' "Anek Bangla"';const ab=ctx.measureText(e.textContent).actualBoundingBoxLeft;e.style.marginLeft=(isFinite(ab)?ab:0)+'px'}}
 const ctx=document.createElement('canvas').getContext('2d');
